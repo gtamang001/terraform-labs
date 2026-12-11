@@ -1,0 +1,34 @@
+aws_region   = "us-east-2"
+vpc_cidr     = "10.100.0.0/16"
+environment  = "lab"
+project_name = "terraform-lab"
+
+subnets = {
+  a = {
+    netnum            = 1
+    availability_zone = "us-east-2a"
+    public            = true
+  }
+
+  b = {
+    netnum            = 2
+    availability_zone = "us-east-2b"
+    public            = true
+  }
+
+  private-a = {
+    netnum            = 11
+    availability_zone = "us-east-2a"
+  }
+
+  private-b = {
+    netnum            = 12
+    availability_zone = "us-east-2b"
+  }
+}
+
+# subnet_a_cidr = "10.100.1.0/24"
+# subnet_b_cidr = "10.100.2.0/24"
+
+# subnet_a_az = "us-east-2a"
+# subnet_b_az = "us-east-2b"
